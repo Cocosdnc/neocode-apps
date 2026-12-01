@@ -59,7 +59,7 @@
     },
     {
       "id": "sillon",
-      "name": "Sillon",
+      "name": "Music Complete Player",
       "active": true,
       "tagline": {
         "fr": "Votre musique, en beauté.",
@@ -76,9 +76,9 @@
       "website": "https://cocosdnc.github.io/neocode-apps/#sillon",
       "scheme": "",
       "android": {
-        "package": "nc.sillon",
+        "package": "com.neocodeconsulting.musiccomplete",
         "storeUrl": "",
-        "apkUrl": "https://github.com/Cocosdnc/neocode-apps/releases/download/sillon/Sillon.apk"
+        "apkUrl": "https://github.com/Cocosdnc/neocode-apps/releases/download/sillon/MusicCompletePlayer.apk"
       },
       "ios": {
         "bundleId": "",

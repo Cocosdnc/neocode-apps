@@ -41,14 +41,14 @@ Nouvelle version : compiler l'APK release **signé avec la clé habituelle de l'
 pas par-dessus l'ancien), puis :
 
 ```powershell
-.\scripts\publier-apk.ps1 -Id sillon -Nom Sillon -Apk ..\Sillon\app\build\outputs\apk\release\app-release.apk -Version 1.1
+.\scripts\publier-apk.ps1 -Id sillon -Nom MusicCompletePlayer -Apk ..\Sillon\app\build\outputs\apk\complet\release\app-complet-release.apk -Version 1.1
 ```
 
 | Appli | Tag | Build | Clé de signature |
 | --- | --- | --- | --- |
 | ScrollSavior | `scrollsavior` | `ScrollSaver\build.cmd android` → `ScrollSavior.apk`, **puis re-signer** (voir dessous) | `ScrollSaver\keystore\upload-keystore.jks` |
 | FunnyAlarm | `funnyalarm` | dossier `Funny Alarm\FunnyAlarm` → `FunnyAlarm-<version>.apk` | celle du projet FunnyAlarm |
-| Sillon | `sillon` | `Sillon\build.cmd release` | `Sillon\keystore\` + `keystore.properties` |
+| Music Complete Player (Sillon) | `sillon` | `Sillon\build.cmd release` | `Sillon\keystore\` + `keystore.properties` |
 | YouMotion | `youmotion` | `YouMotion\build.cmd release` | `YouMotion\keystore\` + `keystore.properties` |
 
 `build.cmd android` signe ScrollSavior avec la clé debug du modèle Expo, publique : ne jamais publier cet APK tel quel.
